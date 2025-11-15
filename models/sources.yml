@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: snowflake
+    database: ETLDW
+    schema: LANDING
+    tables:
+      - name: CUSTOMER
+      - name: PRODUCT
+      - name: STORE
+      - name: SALESPERSON
+      - name: CAMPAIGN
+      - name: DATE
+      - name: SALES
+      
